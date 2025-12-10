@@ -1,0 +1,25 @@
+﻿<Page x:Class="WpfApp1.Page1"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Page1"
+      Height="450" Width="800"
+      Background="LightBlue">
+    <Grid>
+        <ComboBox HorizontalAlignment="Left" Height="51" Margin="48,306,0,0" VerticalAlignment="Top" Width="246" FontSize="20" SelectionChanged="ColorBox_SelectionChanged" x:Name="ColorBox">
+            <ComboBoxItem Content="Выбери цвет" IsSelected="True" Foreground="Gray"/>
+            <ComboBoxItem Content="Белый" />
+            <ComboBoxItem Content="Черный" />
+        </ComboBox>
+        <CheckBox Content="Руль" Margin="439,294,31,136" Checked="Wheel_Checked" Unchecked="Wheel_Unchecked"/>
+        <CheckBox Content="Колеса" Margin="439,332,31,98" Checked="Wheels_Checked" Unchecked="Wheels_Unchecked"/>
+        <CheckBox Content="Магнитола" Margin="439,312,31,118" Checked="Radio_Checked" Unchecked="Radio_Unchecked"/>
+        <CheckBox Content="Бензобак" Margin="439,352,31,78" Checked="Gaz_Checked" Unchecked="Gaz_Unchecked"/>
+        <Button Content="NextPage" HorizontalAlignment="Left" Height="53" Margin="542,387,0,0" VerticalAlignment="Top" Width="216" Click="Button_Click" x:Name="NextPage2"/>
+        <TextBlock TextWrapping="Wrap" Margin="147,52,150,189" FontSize="40" x:Name="Result" Background="Gainsboro" />
+    </Grid>
+</Page>
